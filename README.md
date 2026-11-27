@@ -34,7 +34,9 @@ This project is currently under development.
 - Enhanced risk management analytics
 - Improved data export options
 - More customization features
+## Dashboard Preview
 
+![MFR Forex Journal Dashboard](dashboard.png)
 ## Author
 
 GitHub: [@alphacore09](https://github.com/alphacore09)
